@@ -1,0 +1,32 @@
+table_id	file	description
+S1	S1_dataset_protocol.tsv	Dataset protocol and split statistics.
+S1b	../data_construction/data_construction_chain.tsv	Data construction chain.
+S2	S2_baseline_fairness_and_provenance.tsv	Baseline identity, fairness, provenance and compatible/adapted labels.
+S2b	S2b_hariboss_method_scope.tsv	HARIBOSS-compatible method scope.
+S2c	S2c_fpocketr_formal79_manifest.tsv	fpocketR formal 79 manifest.
+S2d	S2d_fpocketr_fair_protocol.txt	fpocketR fair protocol note.
+S5	../ablation/paper_ablation_primary_mean_std.tsv	Main matched ablation table.
+S11	../ablation/paper_ablation_master_mean_std.tsv	Complete strict ablation table.
+S11b	../ablation/paper_ablation_supplement_mean_std.tsv	Supplement/system/historical ablation variants.
+S11c	../ablation/paper_ablation_mechanism_mean_std.tsv	Mechanism ablation mean/std table.
+S11d	../ablation/paper_ablation_mechanism_core_mean_std.tsv	Mechanism core ablation table.
+S12	../main_benchmark/main_comparison_stochastic_mean_std_master.tsv	Main stochastic baseline comparison.
+S12b	../main_benchmark/ribodib_epoch40_3seed_dataset_summary.tsv	RiboDIB scenario-level dataset summary.
+S12c	../main_benchmark/ribodib_epoch40_3seed_macro_summary.tsv	RiboDIB macro summary.
+S12d	../main_benchmark/rbind_same_benchmark_summary.tsv	RBind deterministic same-benchmark summary.
+S12e	../main_benchmark/fpocketr_official_final_main_table_row.tsv	fpocketR official final main row.
+S12f	../main_benchmark/fpocketr_native_default_three_testsets.tsv	fpocketR native default three testsets.
+S12g	../main_benchmark/fpocketr_native_default_three_testset_macro.tsv	fpocketR native default macro.
+S7	../mechanism/boundary_affinity_paper_ready.tsv	Boundary affinity paper-ready table.
+S7b	../mechanism/boundary_affinity_rna_bootstrap.tsv	Boundary affinity RNA-level bootstrap.
+S7c	../mechanism/boundary_affinity_interpretation.tsv	Boundary affinity interpretation.
+S7d	../mechanism/RELATION_TYPE_ANALYSIS_LIMITATION.txt	Relation-type analysis limitation.
+S7e	../mechanism/BOUNDARY_AFFINITY_FINAL_DIGEST.txt	Boundary affinity final digest.
+S8	../hariboss/hariboss_paper5_final_mean_std.tsv	HARIBOSS final mean/std panel.
+S8b	../hariboss/hariboss_paper5_by_set_3seed_mean_std.tsv	HARIBOSS by-set 3-seed mean/std.
+S9	../hariboss/hariboss_ribodib_vs_mvrbind_harmonized_wilcoxon_holm.tsv	HARIBOSS harmonized Wilcoxon-Holm result.
+S13	S13_hariboss_alignment_audit.tsv	HARIBOSS direct alignment audit.
+S13b	S13b_hariboss_mvrbind_ribodib_24_runs.tsv	HARIBOSS direct 24-run raw table.
+S13c	S13c_hariboss_mvrbind_ribodib_summary.tsv	HARIBOSS direct summary.
+S13d	S13d_hariboss_paired_12run_deltas.tsv	HARIBOSS direct paired 12-run deltas.
+S13e	S13e_hariboss_paired_wilcoxon_holm.tsv	HARIBOSS direct paired Wilcoxon-Holm table.

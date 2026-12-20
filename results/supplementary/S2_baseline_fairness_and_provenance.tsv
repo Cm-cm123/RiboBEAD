@@ -1,0 +1,16 @@
+benchmark	method	identity	train_protocol	seeds	checkpoint_rule	threshold_rule	test_label_selection	reporting
+MVRBind	RiboDIB	Proposed method	Train60 fixed RNA-level 54/6	1,42,1234	fixed epoch 40	predefined Test18=0.60; Apo=0.23; Conformational=0.48	NO	mean ± sample SD across 3 model seeds
+MVRBind	RNABind	official-architecture native/local retraining	method-native Train60 54/6	1,42,1234	validation-selected checkpoint	formal main binary threshold 0.5	NO	mean ± sample SD across 3 model seeds
+MVRBind	RNet/RNetsite	paper-faithful adapted retraining	canonical Train60 54/6	1,42,1234	RF/LGBM/XGB ensemble protocol	fixed 0.5	NO	mean ± sample SD across 3 seeds
+MVRBind	RLBind	fixed-split adapted retraining	canonical Train60 54/6; 60 epochs	1,42,1234	validation AUROC	validation max-MCC	NO	mean ± sample SD across 3 model seeds
+MVRBind	GATRsite-compatible-SS	compatible structural/SS baseline	canonical Train60 54/6; 40 epochs	1,42,1234	validation AUROC	validation only	NO	mean ± sample SD across 3 model seeds
+MVRBind	RNA-FM+MLP	pretrained representation baseline	canonical Train60 54/6; 40 epochs	1,42,1234	validation AUROC	validation max-MCC	NO	mean ± sample SD across 3 model seeds
+MVRBind	RNABERT+MLP	pretrained representation baseline	canonical Train60 54/6	1,42,1234	validation-based	validation max-MCC	NO	mean ± sample SD across 3 model seeds
+MVRBind	CoBRA-M3	adapted/compatible related-task baseline	Train60 fixed RNA-level 54/6	1,42,1234	validation-selected checkpoint	validation max-MCC	NO	mean ± sample SD across 3 model seeds
+MVRBind	RBind	deterministic reimplementation	none	NA	NA	deterministic centrality rule	NO	single deterministic result
+MVRBind	fpocketR	geometry-based deterministic inference	none	NA	NA	geometry/pocket inference rule	NO	single deterministic result
+HARIBOSS	RiboDIB-compatible	structure-compatible/common-protocol instantiation	4 Sets × 3 seeds; max 100 epochs	1,42,1234	validation-selected checkpoint	historical common validation-MCC evaluator	NO	mean ± sample SD across 12 Set×seed cells
+HARIBOSS	PlainEdgeGNN	common-protocol graph baseline	4 Sets × 3 seeds; max 100 epochs	1,42,1234	validation-selected checkpoint	historical common validation-MCC evaluator	NO	mean ± sample SD across 12 Set×seed cells
+HARIBOSS	RNABind-full-ERNIE	adapted RNABind with real ERNIE representation	4 Sets × 3 seeds; max 100 epochs	1,42,1234	validation-selected checkpoint	historical common validation-MCC evaluator	NO	mean ± sample SD across 12 Set×seed cells
+HARIBOSS	RLBind-compatible	compatible baseline	4 Sets × 3 seeds; max 100 epochs	1,42,1234	validation-selected checkpoint	historical common validation-MCC evaluator	NO	mean ± sample SD across 12 Set×seed cells
+HARIBOSS	MVRBind-compatible	parent-model compatible baseline	4 Sets × 3 seeds; max 100 epochs; batch=30	1,42,1234	validation AUROC	historical common validation-MCC evaluator	NO	mean ± sample SD across 12 Set×seed cells

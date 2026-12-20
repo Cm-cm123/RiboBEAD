@@ -1,0 +1,18 @@
+Relation-type analysis limitation
+=================================
+
+The current V56 checkpoint uses one non-self relation source in
+build_relation_edges:
+
+    relation_type 0: exported non-self structural edges
+    relation_type 7: model-added self-loops
+
+The boundary-affinity exporter excludes self-loops. Therefore all exported
+edge rows have relation_type 0.
+
+The relation-type table is not a comparison among multiple non-self
+structural relation types and must not be interpreted as evidence for
+eight distinct structural edge relations.
+
+The edge-affinity and boundary-detection analyses remain valid as analyses
+of learned affinity on the actual non-self graph used by the model.

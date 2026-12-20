@@ -1,0 +1,2 @@
+Method	Method_Family	Accuracy	Precision	Recall	Specificity	F1	MCC	Balanced_Accuracy	AUROC	AUPRC	Decision_Rule	Parameter_Source	i	D	Threshold_Source	Runs_Per_Structure	Epochs	Seeds	Paper_Table
+fpocketR-official (native pocket membership)	Geometry-based deterministic pocket detection	0.6829326772091046	0.3151292209017167	0.1128273582506992	0.9554405786389314	0.1614817713428552	0.10904131831827	0.5341339684448153	0.5354386492800391	0.3635161181449686	score > 0	Official_defaults	42	1.65	Official_native_pocket_membership	1	N/A	N/A	Main_external_comparison

@@ -1,0 +1,46 @@
+HARIBOSS FINAL PAPER EVALUATOR AUTHORITY
+========================================
+
+Authoritative historical common evaluator:
+paper_results/PAPER_READY_FINAL/
+90_EXTERNAL_FAIR_HARIBOSS/
+02_scripts/fair_metrics.py
+
+Authoritative functions:
+- metrics_at_threshold
+- choose_threshold_on_val
+- evaluate_with_val_threshold
+
+Threshold selection:
+1. Use validation labels/probabilities only.
+2. Candidate thresholds:
+   unique(quantile(validation_probability, 0.01 ... 0.99, 99 points)).
+3. Select the threshold maximizing validation MCC.
+4. Strict ">" update is used; ties retain the first encountered threshold.
+5. Test labels are never used for threshold selection.
+6. Binary predictions use probability >= threshold.
+
+Threshold-independent metrics:
+- AUROC
+- AUPRC
+
+Threshold-dependent metrics:
+- MCC
+- Precision
+- Recall
+- F1
+- Accuracy
+
+Final HARIBOSS paper scope:
+- RiboDIB-compatible
+- PlainEdgeGNN
+- RNABind-full-ERNIE
+- RLBind-compatible
+- MVRBind-compatible
+
+Reporting:
+Mean ± sample SD over 12 Set x seed evaluation cells
+(4 official HARIBOSS Sets x 3 model seeds).
+
+This SD must be described as Set-by-seed dispersion,
+not as SD over only three model seeds.

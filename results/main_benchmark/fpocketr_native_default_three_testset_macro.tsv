@@ -1,0 +1,2 @@
+Method	Protocol	Aggregation	Threshold	Decision_Rule	Accuracy	Precision	Recall	Specificity	F1	MCC	Balanced_Accuracy	AUROC	AUPRC	Positive_Prevalence	AUPRC_Above_Prevalence
+fpocketR (official deterministic geometry-based inference; residue-mapped)	Official_native_score_gt_zero	mean_of_Test18_Apo_Conformational	0.0	score > threshold	0.6829326772091046	0.3151292209017167	0.11282735825069921	0.9554405786389314	0.16148177134285527	0.10904131831827006	0.5341339684448153	0.5354386492800391	0.36351611814496865	0.31267372003663696	0.05084239810833166

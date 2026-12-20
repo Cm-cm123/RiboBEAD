@@ -1,0 +1,8 @@
+split_or_scenario	rna_or_structure_count	residue_count	positive_count	notes
+Train60_original	60	3054	950	Original fixed protocol before 54/6 split.
+Train	54	2852	880	Fixed RNA-level training split.
+Validation	6	202	70	Fixed validation split.
+Test18	18	610	207	Bound-state scenario; RiboDIB threshold 0.60.
+Apo_test	8	546	76	Apo scenario; RiboDIB threshold 0.23.
+Conformational_test	47	1160	533	Conformational-change scenario; RiboDIB threshold 0.48.
+All_test_scenarios	73	2316	816	Macro averages are equal-weight scenario averages, not pooled-residue metrics.

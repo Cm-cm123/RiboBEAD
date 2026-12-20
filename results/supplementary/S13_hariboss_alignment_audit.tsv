@@ -1,0 +1,13 @@
+set	seed	validation_residues	test_residues	membership_and_labels_match
+1	1	4971	4230	True
+1	42	4971	4230	True
+1	1234	4971	4230	True
+2	1	2624	5184	True
+2	42	2624	5184	True
+2	1234	2624	5184	True
+3	1	4637	7933	True
+3	42	4637	7933	True
+3	1234	4637	7933	True
+4	1	2062	7455	True
+4	42	2062	7455	True
+4	1234	2062	7455	True

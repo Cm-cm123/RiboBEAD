@@ -1,0 +1,27 @@
+Boundary-affinity mechanism analysis
+====================================
+
+Interpretation: positive same-minus-cross affinity means that same-label edges receive greater propagation affinity than cross-label edges.
+
+[Test18]
+RNA count: 18
+Same-minus-cross affinity: 0.070161 (95% CI 0.026751 to 0.115173)
+Boundary AUROC: 0.610140 (95% CI 0.536622 to 0.688307)
+Boundary AUPRC gain over prevalence: 0.119049 (95% CI 0.049581 to 0.206662)
+
+[Apo_test]
+RNA count: 8
+Same-minus-cross affinity: 0.003889 (95% CI 0.000837 to 0.007088)
+Boundary AUROC: 0.619450 (95% CI 0.532208 to 0.714015)
+Boundary AUPRC gain over prevalence: 0.074595 (95% CI 0.014374 to 0.164846)
+
+[Conformational_test]
+RNA count: 47
+Same-minus-cross affinity: 0.005658 (95% CI 0.004374 to 0.006923)
+Boundary AUROC: 0.570366 (95% CI 0.549693 to 0.590448)
+Boundary AUPRC gain over prevalence: 0.061344 (95% CI 0.042866 to 0.079710)
+
+Implementation limitation
+-------------------------
+The evaluated checkpoint uses one non-self relation type (0) and one self-loop relation type (7).
+The results validate learned boundary affinity on the actual structural graph, not eight distinct non-self relation categories.

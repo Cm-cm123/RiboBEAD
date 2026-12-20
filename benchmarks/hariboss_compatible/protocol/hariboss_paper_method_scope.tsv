@@ -1,0 +1,6 @@
+method	paper_status	paper_identity
+RiboDIB-compatible	include	structure-compatible/common-protocol instantiation
+PlainEdgeGNN	include	common-protocol graph baseline
+RNABind-full-ERNIE	include	RNABind adapted baseline with real ERNIE representation
+RLBind-compatible	include	compatible baseline
+MVRBind-compatible	include	parent-model compatible baseline
