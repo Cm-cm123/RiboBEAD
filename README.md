@@ -161,14 +161,14 @@ For details concerning the data records, evaluation scope,
 and limitations, see
 [REPRODUCIBILITY_NOTES.md](REPRODUCIBILITY_NOTES.md).
 
-## Data Sources
+## Benchmark Documentation
 
-- [MVRBind](https://github.com/cschen-y/MVRBind)
-- [HARIBOSS](https://hariboss.pasteur.cloud/)
+Dataset sources, experimental settings, and evaluation
+protocols are documented in the manuscript, Supporting
+Information, and corresponding benchmark documentation.
 
-Additional information is provided in
-[benchmarks/data_sources.md](benchmarks/data_sources.md)
-and the corresponding benchmark protocols.
+See [benchmarks/data_sources.md](benchmarks/data_sources.md)
+for additional information.
 
 ## Citation
 
